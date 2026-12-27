@@ -1,5 +1,7 @@
 # ArduinoBoy for GB-Z · v2.6
 
+[Download v2.6](https://github.com/nicolasfpauly/Arduino-gb-z/releases/tag/v2.6) · [Version history](CHANGELOG.md)
+
 Send notes and clock from the Game Boy to an OP-XY or DAW, or let an external device play and synchronise GB-Z. One sketch handles both directions over USB MIDI.
 
 **[Open the v2.6 Arduino sketch](firmware/midized_adapter_v2_6/midized_adapter_v2_6.ino)** · ATmega32U4 · Arduino Micro profile · USB MIDI only
