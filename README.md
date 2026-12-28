@@ -2,7 +2,7 @@
 
 [Download v2.6](https://github.com/nicolasfpauly/Arduino-gb-z/releases/tag/v2.6) · [Version history](CHANGELOG.md)
 
-Send notes and clock from the Game Boy to an OP-XY or DAW, or let an external device play and synchronise GB-Z. One sketch handles both directions over USB MIDI.
+Sync GB-Z with an external keyboard, sequencer or DAW over USB MIDI.
 
 **[Open the v2.6 Arduino sketch](firmware/midized_adapter_v2_6/midized_adapter_v2_6.ino)** · ATmega32U4 · Arduino Micro profile · USB MIDI only
 
@@ -24,6 +24,9 @@ Open **MIDI SETTINGS** with **A**. Pick a voice or NOTE with **↑ / ↓**, sele
 | Voice | P1 · Pulse 1 | P2 · Pulse 2 | WV · Wave | NS · Noise |
 | --- | --- | --- | --- | --- |
 | Default MIDI channel | 1 | 2 | 3 | 4 |
+
+<details>
+<summary>MIDI setup and troubleshooting</summary>
 
 ## MIDI OUT · GB-Z drives the rig
 
@@ -51,6 +54,8 @@ Set **SYNC = BOTH** and **NOTE / IN = ON**. Route the keyboard to the adapter. F
 - **Clock works but notes are silent?** Check the NOTE switch, channel, voice volume and note range. Try one voice before routing all four.
 - **Transport stays stopped?** Send Start from the clock source. Check that only one device sends clock.
 - **Button and LEDs.** A short tap sends USB Start or Stop. Holding for at least half a second and releasing manually toggles the adapter's clock role. Use this only to recover a missed handover. The LEDs show power, four beats and link clock activity.
+
+</details>
 
 ## Board and build
 
